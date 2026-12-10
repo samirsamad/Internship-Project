@@ -1,0 +1,144 @@
+<svg viewBox="0 0 1500 980" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#8A3417"/>
+    </marker>
+  </defs>
+
+  <rect width="1500" height="980" fill="#F7F1E8"/>
+  <text x="40" y="45" font-size="26" font-weight="700" fill="#2B2420">Olist E-Commerce Database — Entity Relationship Diagram</text>
+  <text x="40" y="70" font-size="14" fill="#6B5F55">ecommerce_analytics (PostgreSQL) — 9 tables, foreign keys shown as arrows pointing to the parent table</text>
+
+  <!-- ===================== category_translation ===================== -->
+  <g>
+    <rect x="40" y="110" width="230" height="120" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="40" y="110" width="230" height="30" rx="10" fill="#8A3417"/>
+    <text x="55" y="130" font-size="14" font-weight="700" fill="#FFFFFF">category_translation</text>
+    <text x="55" y="158" font-size="12" fill="#2B2420">🔑 product_category_name</text>
+    <text x="55" y="178" font-size="12" fill="#6B5F55">product_category_name_english</text>
+  </g>
+
+  <!-- ===================== customers ===================== -->
+  <g>
+    <rect x="640" y="30" width="230" height="140" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="640" y="30" width="230" height="30" rx="10" fill="#8A3417"/>
+    <text x="655" y="50" font-size="14" font-weight="700" fill="#FFFFFF">customers</text>
+    <text x="655" y="78" font-size="12" fill="#2B2420">🔑 customer_id</text>
+    <text x="655" y="98" font-size="12" fill="#6B5F55">customer_unique_id</text>
+    <text x="655" y="118" font-size="12" fill="#6B5F55">customer_zip_code_prefix</text>
+    <text x="655" y="138" font-size="12" fill="#6B5F55">customer_city, customer_state</text>
+  </g>
+
+  <!-- ===================== sellers ===================== -->
+  <g>
+    <rect x="1230" y="110" width="230" height="120" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="1230" y="110" width="230" height="30" rx="10" fill="#8A3417"/>
+    <text x="1245" y="130" font-size="14" font-weight="700" fill="#FFFFFF">sellers</text>
+    <text x="1245" y="158" font-size="12" fill="#2B2420">🔑 seller_id</text>
+    <text x="1245" y="178" font-size="12" fill="#6B5F55">seller_zip_code_prefix, city, state</text>
+  </g>
+
+  <!-- ===================== products ===================== -->
+  <g>
+    <rect x="40" y="320" width="230" height="160" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="40" y="320" width="230" height="30" rx="10" fill="#8A3417"/>
+    <text x="55" y="340" font-size="14" font-weight="700" fill="#FFFFFF">products</text>
+    <text x="55" y="368" font-size="12" fill="#2B2420">🔑 product_id</text>
+    <text x="55" y="388" font-size="12" fill="#B07A28">🔗 product_category_name</text>
+    <text x="55" y="408" font-size="12" fill="#6B5F55">product_weight_g, dimensions</text>
+    <text x="55" y="428" font-size="12" fill="#6B5F55">product_photos_qty</text>
+    <text x="55" y="448" font-size="12" fill="#6B5F55">product_name_lenght</text>
+  </g>
+
+  <!-- ===================== orders ===================== -->
+  <g>
+    <rect x="630" y="300" width="250" height="200" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="630" y="300" width="250" height="30" rx="10" fill="#8A3417"/>
+    <text x="645" y="320" font-size="14" font-weight="700" fill="#FFFFFF">orders</text>
+    <text x="645" y="348" font-size="12" fill="#2B2420">🔑 order_id</text>
+    <text x="645" y="368" font-size="12" fill="#B07A28">🔗 customer_id</text>
+    <text x="645" y="388" font-size="12" fill="#6B5F55">order_status</text>
+    <text x="645" y="408" font-size="12" fill="#6B5F55">order_purchase_timestamp</text>
+    <text x="645" y="428" font-size="12" fill="#6B5F55">order_approved_at</text>
+    <text x="645" y="448" font-size="12" fill="#6B5F55">order_delivered_carrier_date</text>
+    <text x="645" y="468" font-size="12" fill="#6B5F55">order_delivered_customer_date</text>
+    <text x="645" y="488" font-size="12" fill="#6B5F55">order_estimated_delivery_date</text>
+  </g>
+
+  <!-- ===================== geolocation (standalone) ===================== -->
+  <g>
+    <rect x="1230" y="340" width="230" height="140" rx="10" fill="#FFFFFF" stroke="#B5A88F" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="1230" y="340" width="230" height="30" rx="10" fill="#B5A88F"/>
+    <text x="1245" y="360" font-size="14" font-weight="700" fill="#FFFFFF">geolocation</text>
+    <text x="1245" y="388" font-size="12" fill="#6B5F55">geolocation_zip_code_prefix</text>
+    <text x="1245" y="408" font-size="12" fill="#6B5F55">geolocation_lat, geolocation_lng</text>
+    <text x="1245" y="428" font-size="12" fill="#6B5F55">geolocation_city, geolocation_state</text>
+    <text x="1245" y="455" font-size="11" fill="#9A8C72" font-style="italic">No foreign keys — not joined</text>
+    <text x="1245" y="470" font-size="11" fill="#9A8C72" font-style="italic">directly to customers/sellers</text>
+  </g>
+
+  <!-- ===================== order_items ===================== -->
+  <g>
+    <rect x="300" y="580" width="260" height="180" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="300" y="580" width="260" height="30" rx="10" fill="#8A3417"/>
+    <text x="315" y="600" font-size="14" font-weight="700" fill="#FFFFFF">order_items</text>
+    <text x="315" y="628" font-size="12" fill="#2B2420">🔑 order_id + order_item_id</text>
+    <text x="315" y="648" font-size="12" fill="#B07A28">🔗 order_id → orders</text>
+    <text x="315" y="668" font-size="12" fill="#B07A28">🔗 product_id → products</text>
+    <text x="315" y="688" font-size="12" fill="#B07A28">🔗 seller_id → sellers</text>
+    <text x="315" y="708" font-size="12" fill="#6B5F55">shipping_limit_date</text>
+    <text x="315" y="728" font-size="12" fill="#6B5F55">price, freight_value</text>
+  </g>
+
+  <!-- ===================== order_payments ===================== -->
+  <g>
+    <rect x="630" y="580" width="250" height="150" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="630" y="580" width="250" height="30" rx="10" fill="#8A3417"/>
+    <text x="645" y="600" font-size="14" font-weight="700" fill="#FFFFFF">order_payments</text>
+    <text x="645" y="628" font-size="12" fill="#2B2420">🔑 order_id + payment_sequential</text>
+    <text x="645" y="648" font-size="12" fill="#B07A28">🔗 order_id → orders</text>
+    <text x="645" y="668" font-size="12" fill="#6B5F55">payment_type, payment_installments</text>
+    <text x="645" y="688" font-size="12" fill="#6B5F55">payment_value</text>
+  </g>
+
+  <!-- ===================== order_reviews ===================== -->
+  <g>
+    <rect x="960" y="580" width="250" height="150" rx="10" fill="#FFFFFF" stroke="#8A3417" stroke-width="2"/>
+    <rect x="960" y="580" width="250" height="30" rx="10" fill="#8A3417"/>
+    <text x="975" y="600" font-size="14" font-weight="700" fill="#FFFFFF">order_reviews</text>
+    <text x="975" y="628" font-size="12" fill="#2B2420">review_id</text>
+    <text x="975" y="648" font-size="12" fill="#B07A28">🔗 order_id → orders</text>
+    <text x="975" y="668" font-size="12" fill="#6B5F55">review_score</text>
+    <text x="975" y="688" font-size="12" fill="#6B5F55">review_creation_date</text>
+  </g>
+
+  <!-- ===================== Relationship lines ===================== -->
+  <!-- products -> category_translation -->
+  <path d="M 155 320 L 155 230" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- orders -> customers -->
+  <path d="M 755 300 L 755 170" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- order_items -> orders -->
+  <path d="M 500 580 L 700 500" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- order_items -> products -->
+  <path d="M 380 580 L 220 480" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- order_items -> sellers -->
+  <path d="M 560 620 Q 950 450 1300 230" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- order_payments -> orders -->
+  <path d="M 755 580 L 755 500" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- order_reviews -> orders -->
+  <path d="M 1080 580 L 880 450" fill="none" stroke="#8A3417" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ===================== Legend ===================== -->
+  <g>
+    <rect x="40" y="800" width="1420" height="150" rx="10" fill="#FFFFFF" stroke="#E4D9C8" stroke-width="1"/>
+    <text x="60" y="830" font-size="15" font-weight="700" fill="#2B2420">Legend</text>
+    <text x="60" y="858" font-size="13" fill="#2B2420">🔑  Primary key (uniquely identifies each row in that table)</text>
+    <text x="60" y="880" font-size="13" fill="#B07A28">🔗  Foreign key (an arrow points from the child table to the parent table it references)</text>
+    <text x="60" y="902" font-size="13" fill="#6B5F55">order_items and order_payments use composite primary keys (two columns together), since order_id alone is not unique in either table.</text>
+    <text x="60" y="924" font-size="13" fill="#9A8C72" font-style="italic">geolocation (dashed border) carries no foreign keys and is not directly joined to customers or sellers, since zip code prefixes repeat across many rows.</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxMTM5Yjc4MS0yZTA1LTRkZTQtOTlhMC05YzIzMjJiMjQxZDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLlhzUtJZErj7vceg5m+eIAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZmZhZmY2Mi0zNTFiLTRlZGMtYjJjZC02OWQxMjRiYzk1Y2JscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNog/b/aCtgLY/FdFjfxPM4NQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggy2qO87Vv9HMe7V/1DzVag2HsMxarllZwIMoeAs9LkaekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaG1mQ/trU5PxXlRK7F9QLxsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICowOyOFniLjW+6y0PNam1GieDIB1nMPwzjmsRYgPiazZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSVFZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjExMzliNzgxLTJlMDUtNGRlNC05OWEwLTljMjMyMmIyNDFkMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlkZjA0NTdlLWI5YzMtNDRjYy05ZDE0LTY3NThlOGIwOTgwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDLao7ztW/0cx7tX/UPNVqDYewzFquWVnAgyh4Cz0uRp6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggz29446mJWB3lDzr6dc5/kS+7yGRFjNBLdtKWIawtMaaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2wW2w84bbV2bX34965wgB3ii4znz0Dpzj8ApHRHcc6t0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHMUL53yI8iDYUVk9zbRulHpOK8WoQlsoXCwh0JTLW2BfawPJHPO+6ZnHavIU2r8WdAh3/2/591AQBg2DLmymrQ=</c2pa:manifest></metadata></svg>

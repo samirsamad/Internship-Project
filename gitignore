@@ -1,0 +1,9 @@
+# Raw data (download from Kaggle instead)
+*.csv
+
+# Office temp files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
